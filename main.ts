@@ -6,10 +6,12 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const ENTRY = `Iced Matcha Latte
-4g ceremonial matcha, 60g hot water, 180g milk, 12g simple syrup, ice.
-Whisk matcha with water until smooth. Put ice and milk in a glass, stir in syrup, then pour matcha on top for layers. Stir and drink.
-Tip: do not use boiling water, or the matcha will taste bitter.`;
+const ENTRY = `Iced Matcha Latte (1 glass)
+4g ceremonial matcha, 60g water at 75°C, 180g cold milk, 12g simple syrup, 120g ice.
+1. Sift matcha into a bowl. Add water; whisk briskly in a W motion for 20-30 seconds until smooth and lightly frothy.
+2. Stir syrup into milk. Fill a glass with ice, pour in the milk, then slowly pour matcha over the back of a spoon so it layers on top.
+3. Stir before drinking.
+Tip: 75°C water (not boiling) keeps matcha sweet and umami; boiling water makes it bitter.`;
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 const text = ENTRY.trim();

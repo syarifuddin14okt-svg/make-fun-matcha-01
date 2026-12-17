@@ -2,17 +2,22 @@
 
 # The Perfect Iced Matcha Latte in Grams
 
-> Iced Matcha Latte
-> 4g ceremonial matcha, 60g hot water, 180g milk, 12g simple syrup, ice.
-> Whisk matcha with water until smooth. Put ice and milk in a glass, stir in syrup, then pour matcha on top for layers. Stir and drink.
-> Tip: do not use boiling water, or the matcha will taste bitter.
+> Iced Matcha Latte (1 glass)
+> 4g ceremonial matcha, 60g water at 75°C, 180g cold milk, 12g simple syrup, 120g ice.
+> 1. Sift matcha into a bowl. Add water; whisk briskly in a W motion for 20-30 seconds until smooth and lightly frothy.
+> 2. Stir syrup into milk. Fill a glass with ice, pour in the milk, then slowly pour matcha over the back of a spoon so it layers on top.
+> 3. Stir before drinking.
+> Tip: 75°C water (not boiling) keeps matcha sweet and umami; boiling water makes it bitter.
 
 ## Why it wins
 
-Every ingredient is in grams with a balanced ratio (4g matcha to 60g water
-to 180g milk), the whisking and layering order is unambiguous, and one
-temperature tip prevents the most common home mistake — bitter matcha from
-boiling water. No extra ingredients, nothing to guess.
+Every ingredient is in grams with a balanced, cafe-style ratio (4g matcha :
+60g water : 180g milk : 12g syrup, over 120g ice). The steps remove all
+guessing: sift first so there are no clumps, whisk in a W motion for a timed
+20–30 seconds, sweeten the milk so the syrup actually dissolves cold, and
+pour over a spoon for a clean layer. One specific temperature tip — 75°C,
+not boiling — prevents the most common home mistake, bitter matcha. No extra
+ingredients (482 characters, gate 1–500).
 
 ## How to run
 
